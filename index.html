@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="zh-TW" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>屏東出發 宜蘭・花東四天三夜員工旅遊行程表</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'Noto Sans TC', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            500: '#0284c7',
+                            600: '#0369a1',
+                            700: '#035485',
+                            800: '#075985',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans min-h-screen flex flex-col antialiased">
+
+    <!-- Top Navigation Header -->
+    <header class="sticky top-0 z-50 glass-panel border-b border-slate-200/80 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <div class="bg-brand-600 text-white p-2.5 rounded-xl shadow-md shadow-brand-500/20">
+                    <i class="fa-solid fa-bus text-xl"></i>
+                </div>
+                <div>
+                    <h1 class="font-bold text-lg text-slate-900 leading-tight">屏東出發 宜蘭・花東四天三夜</h1>
+                    <p class="text-xs text-slate-500 font-medium">12月中旬 員工旅遊完整行程規劃</p>
+                </div>
+            </div>
+            <div class="flex items-center space-x-2">
+                <button onclick="window.print()" class="hidden sm:inline-flex items-center space-x-1.5 text-xs bg-white border border-slate-200 text-slate-700 px-3 py-2 rounded-lg hover:bg-slate-50 transition font-medium shadow-sm">
+                    <i class="fa-solid fa-print"></i>
+                    <span>列印行程</span>
+                </button>
+                <a href="#checklist" class="inline-flex items-center space-x-1.5 text-xs bg-emerald-600 text-white px-3 py-2 rounded-lg hover:bg-emerald-700 transition font-medium shadow-sm">
+                    <i class="fa-solid fa-clipboard-check"></i>
+                    <span>行前清單</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="bg-gradient-to-br from-brand-700 via-brand-600 to-indigo-800 text-white py-8 px-4 relative overflow-hidden">
+        <div class="absolute -right-10 -bottom-10 opacity-10 text-9xl font-black pointer-events-none select-none">
+            TOUR
+        </div>
+        <div class="max-w-6xl mx-auto">
+            <div class="inline-flex items-center space-x-2 bg-white/10 backdrop-blur-md px-3 py-1 rounded-full text-xs font-medium text-brand-100 mb-3">
+                <i class="fa-solid fa-calendar-days text-amber-300"></i>
+                <span>12月中旬出發 ｜ 4天3夜 環島之旅</span>
+            </div>
+            <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight mb-2">精選景點 × 高山森林 × 溫泉秘境 × 在地美食</h2>
+            <p class="text-slate-200 text-sm max-w-2xl font-light leading-relaxed">
+                集合點：<strong class="text-white font-semibold">屏東長耘花園</strong> (瑞光路三段) ｜ 全程依交通部法規控管遊覽車司機工時，每日行車與景點皆經精心優化。
+            </p>
+
+            <!-- Overview Badges -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-6">
+                <div class="bg-white/10 backdrop-blur-sm p-3 rounded-xl border border-white/10">
+                    <div class="text-xs text-brand-100 mb-0.5">集合時間</div>
+                    <div class="text-sm font-bold text-white flex items-center gap-1.5">
+                        <i class="fa-regular fa-clock text-amber-300"></i> Day 1 06:30
+                    </div>
+                </div>
+                <div class="bg-white/10 backdrop-blur-sm p-3 rounded-xl border border-white/10">
+                    <div class="text-xs text-brand-100 mb-0.5">住宿地點</div>
+                    <div class="text-sm font-bold text-white truncate">礁溪 ➔ 丸山 ➔ 玉里</div>
+                </div>
+                <div class="bg-white/10 backdrop-blur-sm p-3 rounded-xl border border-white/10">
+                    <div class="text-xs text-brand-100 mb-0.5">特色饗宴</div>
+                    <div class="text-sm font-bold text-white truncate">烤鴨/烤肉車/桶仔雞/海鮮</div>
+                </div>
+                <div class="bg-white/10 backdrop-blur-sm p-3 rounded-xl border border-white/10">
+                    <div class="text-xs text-brand-100 mb-0.5">司機工時</div>
+                    <div class="text-sm font-bold text-emerald-300 flex items-center gap-1.5">
+                        <i class="fa-solid fa-shield-halved"></i> 完全合規 (&le;11h)
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sticky Navigation Tabs -->
+    <nav class="sticky top-[57px] z-40 bg-white border-b border-slate-200 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 flex items-center space-x-1 overflow-x-auto hide-scrollbar py-2">
+            <button onclick="switchTab('day1')" id="tab-day1" class="nav-tab px-4 py-2 rounded-xl text-sm font-bold whitespace-nowrap transition-all duration-200 flex items-center space-x-2 bg-brand-600 text-white shadow-md shadow-brand-500/20">
+                <span class="bg-white/20 px-2 py-0.5 rounded-md text-xs">Day 1</span>
+                <span>宜蘭礁溪泡湯</span>
+            </button>
+            <button onclick="switchTab('day2')" id="tab-day2" class="nav-tab px-4 py-2 rounded-xl text-sm font-bold whitespace-nowrap transition-all duration-200 flex items-center space-x-2 text-slate-600 hover:bg-slate-100">
+                <span class="bg-slate-200 px-2 py-0.5 rounded-md text-xs text-slate-700">Day 2</span>
+                <span>太平山高山森林</span>
+            </button>
+            <button onclick="switchTab('day3')" id="tab-day3" class="nav-tab px-4 py-2 rounded-xl text-sm font-bold whitespace-nowrap transition-all duration-200 flex items-center space-x-2 text-slate-600 hover:bg-slate-100">
+                <span class="bg-slate-200 px-2 py-0.5 rounded-md text-xs text-slate-700">Day 3</span>
+                <span>羅東林場・粉鳥林・玉里</span>
+            </button>
+            <button onclick="switchTab('day4')" id="tab-day4" class="nav-tab px-4 py-2 rounded-xl text-sm font-bold whitespace-nowrap transition-all duration-200 flex items-center space-x-2 text-slate-600 hover:bg-slate-100">
+                <span class="bg-slate-200 px-2 py-0.5 rounded-md text-xs text-slate-700">Day 4</span>
+                <span>東海岸都蘭・南迴返程</span>
+            </button>
+            <button onclick="switchTab('notice')" id="tab-notice" class="nav-tab px-4 py-2 rounded-xl text-sm font-bold whitespace-nowrap transition-all duration-200 flex items-center space-x-2 text-emerald-700 bg-emerald-50 hover:bg-emerald-100 ml-auto">
+                <i class="fa-solid fa-circle-info"></i>
+                <span>行前須知與準備</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Content Container -->
+    <main class="max-w-6xl mx-auto px-4 py-6 flex-1 w-full">
+
+        <!-- DAY 1 SECTION -->
+        <section id="content-day1" class="tab-content space-y-6">
+            <!-- Day Header Card -->
+            <div class="bg-white p-5 rounded-2xl border border-slate-200/80 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-4">
+                <div>
+                    <div class="flex items-center space-x-2">
+                        <span class="bg-brand-100 text-brand-800 font-extrabold px-3 py-1 rounded-lg text-xs">第一天 ｜ 西部北上與宜蘭采風</span>
+                        <span class="bg-emerald-100 text-emerald-800 text-xs font-semibold px-2.5 py-1 rounded-lg flex items-center gap-1">
+                            <i class="fa-solid fa-check-circle"></i> 司機當日工時 10 小時（安全合規）
+                        </span>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mt-2">屏東 ➔ 苗栗雅聞 ➔ 桃園龍潭午餐 ➔ 宜蘭礁溪泡湯 ➔ 櫻桃鴨</h3>
+                </div>
+                <div class="bg-amber-50 border border-amber-200/80 rounded-xl p-3 text-xs text-amber-900 max-w-sm">
+                    <i class="fa-solid fa-lightbulb text-amber-600 mr-1"></i>
+                    <strong>時間控管提醒：</strong> 16:30 抵達礁溪飯店後，遊覽車停妥司機即下班。晚餐及晚間散步全團採<strong class="underline">步行前往</strong>。
+                </div>
+            </div>
+
+            <!-- Timeline Day 1 -->
+            <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm space-y-6">
+                <!-- Timeline Item -->
+                <div class="flex gap-4 relative pb-6 border-l-2 border-brand-200 pl-6 ml-3 last:border-0 last:pb-0">
+                    <div class="absolute -left-[17px] top-0 w-8 h-8 rounded-full bg-brand-600 text-white flex items-center justify-center text-sm shadow">
+                        <i class="fa-solid fa-bus"></i>
+                    </div>
+                    <div class="flex-1">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <span class="text-sm font-bold text-brand-600">06:30 - 07:00</span>
+                            <span class="bg-slate-100 text-slate-600 text-xs px-2.5 py-0.5 rounded-full font-medium">屏東集合點</span>
+                        </div>
+                        <h4 class="text-base font-bold text-slate-900 mt-1">屏東長耘花園集合出發</h4>
+                        <p class="text-sm text-slate-600 mt-1">集合上車、說明行程與注意事項，準時出發，走國道 1 號北上。</p>
+                        <div class="text-xs text-slate-500 mt-2 flex items-center gap-1">
+                            <i class="fa-solid fa-location-dot text-slate-400"></i> 屏東市瑞光路三段
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Timeline Item -->
+                <div class="flex gap-4 relative pb-6 border-l-2 border-slate-200 pl-6 ml-3">
+                    <div class="absolute -left-[17px] top-0 w-8 h-8 rounded-full bg-slate-200 text-slate-600 flex items-center justify-center text-xs">
+                        <i class="fa-solid fa-restroom"></i>
+                    </div>
+                    <div class="flex-1">
+                        <span class="text-sm font-bold text-slate-500">08:00 - 08:20</span>
+                        <h4 class="text-base font-bold text-slate-900 mt-1">台南新營服務區 (國1)</h4>
+                        <p class="text-sm text-slate-600 mt-1">國道休息站下車伸展筋骨、補給水分與使用洗手室。</p>
+                        <span class="inline-block bg-slate-100 text-slate-600 text-xs px-2 py-0.5 rounded mt-2">🚻 休息站洗手間</span>
+                    </div>
+                </div>
+
+                <!-- Timeline Item -->
+                <div class="flex gap-4 relative pb-6 border-l-2 border-brand-200 pl-6 ml-3">
+                    <div class="absolute -left-[17px] top-0 w-8 h-8 rounded-full bg-emerald-500 text-white flex items-center justify-center text-xs shadow">
+                        <i class="fa-solid fa-leaf"></i>
+                    </div>
+                    <div class="flex-1">
+                        <span class="text-sm font-bold text-brand-600">09:30 - 10:30</span>
+                        <h4 class="text-base font-bold text-slate-900 mt-1">雅聞香草植物工廠（苗栗三義）</h4>
+                        <p class="text-sm text-slate-600 mt-1">國道 1 號三義交流道下僅 5 分鐘。參觀香料植物園、香氛體驗區，團員可舒適逛園區並採買伴手禮。</p>
+                        <span class="inline-block bg-emerald-50 text-emerald-700 text-xs px-2 py-0.5 rounded mt-2 border border-emerald-200">🚻 免門票 / 設有完善洗手間與遊覽車專用停車場</span>
+                    </div>
+                </div>
+
+                <!-- Timeline Item -->
+                <div class="flex gap-4 relative pb-6 border-l-2 border-amber-200 pl-6 ml-3">
+                    <div class="absolute -left-[17px] top-0 w-8 h-8 rounded-full bg-amber-500 text-white flex items-center justify-center text-xs shadow">
+                        <i class="fa-solid fa-utensils"></i>
+                    </div>
+                    <div class="flex-1">
+                        <span class="text-sm font-bold text-amber-600">12:00 - 13:30</span>
+                        <h4 class="text-base font-bold text-slate-900 mt-1">大楊梅鵝莊（龍潭店）【午餐】</h4>
+                        <p class="text-sm text-slate-600 mt-1">經國 1 新竹系統轉國 3 龍潭交流道下，享用招牌鵝肉、道地客家炒米苔目與客家道地合菜。</p>
+                        <span class="inline-block bg-amber-50 text-amber-700 text-xs px-2 py-0.5 rounded mt-2 border border-amber-200">🍽️ 客家經典合菜 / 建議提前訂桌</span>
+                    </div>
+                </div>
+
+                <!-- Timeline Item -->
+                <div class="flex gap-4 relative pb-6 border-l-2 border-brand-200 pl-6 ml-3">
+                    <div class="absolute -left-[17px] top-0 w-8 h-8 rounded-full bg-brand-500 text-white flex items-center justify-center text-xs shadow">
+                        <i class="fa-solid fa-camera"></i>
+                    </div>
+                    <div class="flex-1">
+                        <span class="text-sm font-bold text-brand-600">14:30 - 16:00</span>
+                        <h4 class="text-base font-bold text-slate-900 mt-1">下午景點（三擇一彈性安排）</h4>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mt-3">
+                            <div class="bg-slate-50 p-3 rounded-xl border border-slate-200">
+                                <div class="font-bold text-slate-800 text-sm">選項 1. 坪林茶業博物館</div>
+                                <p class="text-xs text-slate-500 mt-1">走國 3 接國 5，茶文化導覽與閩南莊園散步。</p>
+                            </div>
+                            <div class="bg-slate-50 p-3 rounded-xl border border-slate-200">
+                                <div class="font-bold text-slate-800 text-sm">選項 2. 潭酵天地觀光工廠</div>
+                                <p class="text-xs text-slate-500 mt-1">免費果醋試飲、室內超大雙層溜滑梯（雨天首選）。</p>
+                            </div>
+                            <div class="bg-slate-50 p-3 rounded-xl border border-slate-200">
+                                <div class="font-bold text-slate-800 text-sm">選項 3. 回巢農場</div>
+                                <p class="text-xs text-slate-500 mt-1">美國西部荒野風、可愛水豚與笑笑羊親密互動。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Timeline Item -->
+                <div class="flex gap-4 relative pb-6 border-l-2 border-purple-200 pl-6 ml-3">
+                    <div class="absolute -left-[17px] top-0 w-8 h-8 rounded-full bg-purple-600 text-white flex items-center justify-center text-xs shadow">
+                        <i class="fa-solid fa-hotel"></i>
+                    </div>
+                    <div class="flex-1">
+                        <div class="flex items-center gap-2">
+                            <span class="text-sm font-bold text-purple-600">16:30</span>
+                            <span class="bg-rose-100 text-rose-700 text-xs px-2 py-0.5 rounded font-bold">⚠️ 司機收工放行</span>
+                        </div>
+                        <h4 class="text-base font-bold text-slate-900 mt-1">飯店 Check-in ➔ 溫泉泡湯</h4>
+                        <p class="text-sm text-slate-600 mt-1">入住 <strong>捷絲旅 宜蘭礁溪館</strong> 或 <strong>品文旅</strong>。遊覽車停妥、司機直接收工下班（工時約 10 小時，符合法規）。全團享受飯店溫泉設施。</p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item -->
+                <div class="flex gap-4 relative border-l-2 border-slate-200 pl-6 ml-3">
+                    <div class="absolute -left-[17px] top-0 w-8 h-8 rounded-full bg-slate-800 text-white flex items-center justify-center text-xs">
+                        <i class="fa-solid fa-moon"></i>
+                    </div>
+                    <div class="flex-1">
+                        <span class="text-sm font-bold text-slate-700">18:30 - 21:00</span>
+                        <h4 class="text-base font-bold text-slate-900 mt-1">礁溪櫻桃鴨大餐 ＆ 市區散步漫遊</h4>
+                        <p class="text-sm text-slate-600 mt-1">全團<strong>步行前往</strong>享用櫻桃鴨全鴨宴（庄腳店 / 晶泉豐旅 / 兆品），餐後於礁溪溫泉公園散步、泡腳，採買在地特色手搖飲（美茶坊 / 玉圓堂 / 叮哥）。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DAY 2 SECTION -->
+        <section id="content-day2" class="tab-content hidden space-y-6">
+            <!-- Day Header Card -->
+            <div class="bg-white p-5 rounded-2xl border border-slate-200/80 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-4">
+                <div>
+                    <div class="flex items-center space-x-2">
+                        <span class="bg-emerald-100 text-emerald-800 font-extrabold px-3 py-1 rounded-lg text-xs">第二天 ｜ 高山森林與烤肉派對</span>
+                        <span class="bg-emerald-100 text-emerald-800 text-xs font-semibold px-2.5 py-1 rounded-lg flex items-center gap-1">
+                            <i class="fa-solid fa-check-circle"></i> 司機當日工時 9.5 小時（完全合規）
+                        </span>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mt-2">礁溪 ➔ 太平山森林遊樂區 (見晴步道/蹦蹦車) ➔ 夜宿冬山丸山村民宿</h3>
+                </div>
+                <div class="bg-emerald-50 border border-emerald-200/80 rounded-xl p-3 text-xs text-emerald-900 max-w-sm">
+                    <i class="fa-solid fa-temperature-arrow-down text-emerald-600 mr-1"></i>
+                    <strong>保暖提醒：</strong> 太平山海拔近 2,000 公尺，12月山頂氣溫常低於 10°C，請務必攜帶保暖外套與保溫瓶！
+                </div>
+            </div>
+
+            <!-- Timeline Day 2 -->
+            <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm space-y-6">
+                <!-- Timeline Item -->
+                <div class="flex gap-4 relative pb-6 border-l-2 border-emerald-200 pl-6 ml-3">
+                    <div class="absolute -left-[17px] top-0 w-8 h-8 rounded-full bg-emerald-600 text-white flex items-center justify-center text-xs shadow">
+                        <i class="fa-solid fa-person-walking-luggage"></i>
+                    </div>
+                    <div class="flex-1">
+                        <span class="text-sm font-bold text-emerald-600">07:00 - 08:00</span>
+                        <h4 class="text-base font-bold text-slate-900 mt-1">飯店早餐 / 退房</h4>
+                        <p class="text-sm text-slate-600 mt-1">享用飯店早餐、辦理退房，<strong class="text-rose-600">準時 08:00 集合上車出發</strong>（確保順利趕上太平山行程）。</p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item -->
+                <div class="flex gap-4 relative pb-6 border-l-2 border-slate-200 pl-6 ml-3">
+                    <div class="absolute -left-[17px] top-0 w-8 h-8 rounded-full bg-slate-200 text-slate-600 flex items-center justify-center text-xs">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                    </div>
+                    <div class="flex-1">
+                        <span class="text-sm font-bold text-slate-500">09:00 - 09:20</span>
+                        <h4 class="text-base font-bold text-slate-900 mt-1">大同鄉 / 泰雅大橋超商【高山補給點】</h4>
+                        <p class="text-sm text-slate-600 mt-1">上山前最後大型超商停靠，補充洗手室、採買高山零食、熱飲與備用物資。</p>
+                        <span class="inline-block bg-slate-100 text-slate-600 text-xs px-2 py-0.5 rounded mt-2">🚻 洗手室補給</span>
+                    </div>
+                </div>
+
+                <!-- Timeline Item -->
+                <div class="flex gap-4 relative pb-6 border-l-2 border-emerald-200 pl-6 ml-3">
+                    <div class="absolute -left-[17px] top-0 w-8 h-8 rounded-full bg-emerald-600 text-white flex items-center justify-center text-xs shadow">
+                        <i class="fa-solid fa-tree"></i>
+                    </div>
+                    <div class="flex-1">
+                        <span class="text-sm font-bold text-emerald-600">10:30 - 12:30</span>
+                        <h4 class="text-base font-bold text-slate-900 mt-1">太平山國家森林遊樂區</h4>
+                        <p class="text-sm text-slate-600 mt-1">經土場售票口上山。漫步全球最美小徑之一「見晴懷古步道」，享受芬多精與高山舊鐵道美景。</p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item -->
+                <div class="flex gap-4 relative pb-6 border-l-2 border-amber-200 pl-6 ml-3">
+                    <div class="absolute -left-[17px] top-0 w-8 h-8 rounded-full bg-amber-500 text-white flex items-center justify-center text-xs shadow">
+                        <i class="fa-solid fa-utensils"></i>
+                    </div>
+                    <div class="flex-1">
+                        <span class="text-sm font-bold text-amber-600">12:30 - 13:40</span>
+                        <h4 class="text-base font-bold text-slate-900 mt-1">太平山莊餐廳【午餐】</h4>
+                        <p class="text-sm text-slate-600 mt-1">於太平山莊享用熱騰騰的高山山林團體合菜。</p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item -->
+                <div class="flex gap-4 relative pb-6 border-l-2 border-emerald-200 pl-6 ml-3">
+                    <div class="absolute -left-[17px] top-0 w-8 h-8 rounded-full bg-emerald-600 text-white flex items-center justify-center text-xs shadow">
+                        <i class="fa-solid fa-train"></i>
+                    </div>
+                    <div class="flex-1">
+                        <span class="text-sm font-bold text-emerald-600">13:40 - 15:30</span>
+                        <h4 class="text-base font-bold text-slate-900 mt-1">蹦蹦車體驗 / 茂興懷舊步道散步</h4>
+                        <p class="text-sm text-slate-600 mt-1">乘坐黃色蹦蹦車穿梭高山森林，抵達茂興站漫步森林步道（視當日現場車票班次彈性調整）。</p>
+                        <span class="inline-block bg-amber-50 text-amber-800 text-xs px-2 py-0.5 rounded mt-2 border border-amber-200">⚠️ 15:30 準時發車下山，避開山區午後濃霧</span>
+                    </div>
+                </div>
+
+                <!-- Timeline Item -->
+                <div class="flex gap-4 relative pb-6 border-l-2 border-purple-200 pl-6 ml-3">
+                    <div class="absolute -left-[17px] top-0 w-8 h-8 rounded-full bg-purple-600 text-white flex items-center justify-center text-xs shadow">
+                        <i class="fa-solid fa-house"></i>
+                    </div>
+                    <div class="flex-1">
+                        <span class="text-sm font-bold text-purple-600">17:30</span>
+                        <h4 class="text-base font-bold text-slate-900 mt-1">冬山丸山村民宿 Check-in ➔ 司機收工</h4>
+                        <p class="text-sm text-slate-600 mt-1">下山抵達冬山鄉丸山村民宿。分配房間、卸行李，遊覽車停妥司機收工休息。</p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item -->
+                <div class="flex gap-4 relative border-l-2 border-slate-200 pl-6 ml-3">
+                    <div class="absolute -left-[17px] top-0 w-8 h-8 rounded-full bg-rose-500 text-white flex items-center justify-center text-xs shadow">
+                        <i class="fa-solid fa-fire-burner"></i>
+                    </div>
+                    <div class="flex-1">
+                        <span class="text-sm font-bold text-rose-600">18:30 - 21:00</span>
+                        <h4 class="text-base font-bold text-slate-900 mt-1">【晚餐】專屬烤肉車包場派對</h4>
+                        <p class="text-sm text-slate-600 mt-1">專業烤肉車直接進駐民宿庭院現場代烤！享用澎湃炭烤串燒、熱炒與團員暢飲歡聚時光。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DAY 3 SECTION -->
+        <section id="content-day3" class="tab-content hidden space-y-6">
+            <!-- Day Header Card -->
+            <div class="bg-white p-5 rounded-2xl border border-slate-200/80 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-4">
+                <div>
+                    <div class="flex items-center space-x-2">
+                        <span class="bg-sky-100 text-sky-800 font-extrabold px-3 py-1 rounded-lg text-xs">第三天 ｜ 林場・海岸秘境與縱谷移動</span>
+                        <span class="bg-emerald-100 text-emerald-800 text-xs font-semibold px-2.5 py-1 rounded-lg flex items-center gap-1">
+                            <i class="fa-solid fa-check-circle"></i> 司機當日工時 10 小時（符合法規）
+                        </span>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mt-2">羅東林業園區 ➔ 粉鳥林一把小雨傘(午餐2h) ➔ 蘇花改 ➔ 糖廠/牧場 ➔ 玉里</h3>
+                </div>
+                <div class="bg-sky-50 border border-sky-200/80 rounded-xl p-3 text-xs text-sky-900 max-w-sm">
+                    <i class="fa-solid fa-route text-sky-600 mr-1"></i>
+                    <strong>長途順暢規劃：</strong> 蘇花改接台9線長途拉車，中途於光復糖廠/瑞穗牧場停靠 1 小時吃冰舒展筋骨！
+                </div>
+            </div>
+
+            <!-- Timeline Day 3 -->
+            <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm space-y-6">
+                <!-- Timeline Item -->
+                <div class="flex gap-4 relative pb-6 border-l-2 border-sky-200 pl-6 ml-3">
+                    <div class="absolute -left-[17px] top-0 w-8 h-8 rounded-full bg-sky-600 text-white flex items-center justify-center text-xs shadow">
+                        <i class="fa-solid fa-bus"></i>
+                    </div>
+                    <div class="flex-1">
+                        <span class="text-sm font-bold text-sky-600">07:30 - 08:30</span>
+                        <h4 class="text-base font-bold text-slate-900 mt-1">民宿早餐 / Check-out</h4>
+                        <p class="text-sm text-slate-600 mt-1">享用民宿早餐、辦理退房，08:30 出發前往羅東。</p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item -->
+                <div class="flex gap-4 relative pb-6 border-l-2 border-emerald-200 pl-6 ml-3">
+                    <div class="absolute -left-[17px] top-0 w-8 h-8 rounded-full bg-emerald-600 text-white flex items-center justify-center text-xs shadow">
+                        <i class="fa-solid fa-tree"></i>
+                    </div>
+                    <div class="flex-1">
+                        <span class="text-sm font-bold text-emerald-600">09:00 - 10:30</span>
+                        <h4 class="text-base font-bold text-slate-900 mt-1">羅東林業文化園區</h4>
+                        <p class="text-sm text-slate-600 mt-1">林場平坦木棧道漫步、貯木池賞鳥生態、復古蒸汽火車頭拍照舒活。</p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item -->
+                <div class="flex gap-4 relative pb-6 border-l-2 border-amber-200 pl-6 ml-3">
+                    <div class="absolute -left-[17px] top-0 w-8 h-8 rounded-full bg-amber-500 text-white flex items-center justify-center text-xs shadow">
+                        <i class="fa-solid fa-umbrella-beach"></i>
+                    </div>
+                    <div class="flex-1">
+                        <span class="text-sm font-bold text-amber-600">11:30 - 13:30</span>
+                        <h4 class="text-base font-bold text-slate-900 mt-1">粉鳥林的一把小雨傘 ＆ 秘境海灣【午餐 2 小時】</h4>
+                        <p class="text-sm text-slate-600 mt-1">經蘇花改至東澳。於「一把小雨傘」享用在地海鮮特色風味餐（1.5h），餐後步行至粉鳥林秘境海灣欣賞壯麗奇岩美景（30m）。</p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item -->
+                <div class="flex gap-4 relative pb-6 border-l-2 border-sky-200 pl-6 ml-3">
+                    <div class="absolute -left-[17px] top-0 w-8 h-8 rounded-full bg-sky-500 text-white flex items-center justify-center text-xs shadow">
+                        <i class="fa-solid fa-ice-cream"></i>
+                    </div>
+                    <div class="flex-1">
+                        <span class="text-sm font-bold text-sky-600">15:30 - 16:30</span>
+                        <h4 class="text-base font-bold text-slate-900 mt-1">花蓮縱谷中繼休息（二擇一）</h4>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-2">
+                            <div class="bg-slate-50 p-3 rounded-xl border border-slate-200">
+                                <div class="font-bold text-slate-800 text-sm">選項 A. 花蓮光復糖廠</div>
+                                <p class="text-xs text-slate-500 mt-1">品嚐經典台糖冰品、餵魚、日式宿舍群散步。</p>
+                            </div>
+                            <div class="bg-slate-50 p-3 rounded-xl border border-slate-200">
+                                <div class="font-bold text-slate-800 text-sm">選項 B. 瑞穗牧場</div>
+                                <p class="text-xs text-slate-500 mt-1">品嚐現擠鮮奶、鮮奶酪、鮮奶饅頭與看乳牛。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Timeline Item -->
+                <div class="flex gap-4 relative border-l-2 border-purple-200 pl-6 ml-3">
+                    <div class="absolute -left-[17px] top-0 w-8 h-8 rounded-full bg-purple-600 text-white flex items-center justify-center text-xs shadow">
+                        <i class="fa-solid fa-bowl-rice"></i>
+                    </div>
+                    <div class="flex-1">
+                        <span class="text-sm font-bold text-purple-600">17:30 - 20:00</span>
+                        <h4 class="text-base font-bold text-slate-900 mt-1">玉里 Check-in ➔ 秋月食堂【晚餐】➔ 司機收工</h4>
+                        <p class="text-sm text-slate-600 mt-1">17:30 抵達玉里 Check-in，18:30 於「秋月食堂」享用日式定食合菜。晚餐後司機收工。團員可步行品嚐玉里麵、橋頭臭豆腐。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DAY 4 SECTION -->
+        <section id="content-day4" class="tab-content hidden space-y-6">
+            <!-- Day Header Card -->
+            <div class="bg-white p-5 rounded-2xl border border-slate-200/80 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-4">
+                <div>
+                    <div class="flex items-center space-x-2">
+                        <span class="bg-indigo-100 text-indigo-800 font-extrabold px-3 py-1 rounded-lg text-xs">第四天 ｜ 東海岸・南迴風光與返抵屏東</span>
+                        <span class="bg-emerald-100 text-emerald-800 text-xs font-semibold px-2.5 py-1 rounded-lg flex items-center gap-1">
+                            <i class="fa-solid fa-check-circle"></i> 19:00 前抵屏東 (工時 11h 完美合規)
+                        </span>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mt-2">玉里神社 ➔ 都蘭桶仔雞 ➔ 太麻里貓咪土地公 ➔ 大武南迴驛 ➔ 枋寮 ➔ 屏東</h3>
+                </div>
+                <div class="bg-indigo-50 border border-indigo-200/80 rounded-xl p-3 text-xs text-indigo-900 max-w-sm">
+                    <i class="fa-solid fa-clock-rotate-left text-indigo-600 mr-1"></i>
+                    <strong>提前 08:00 出發：</strong> 玉長公路接東海岸，傍晚於枋寮享用海景晚餐，預計 18:45~19:00 返抵屏東長耘花園。
+                </div>
+            </div>
+
+            <!-- Timeline Day 4 -->
+            <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm space-y-6">
+                <!-- Timeline Item -->
+                <div class="flex gap-4 relative pb-6 border-l-2 border-indigo-200 pl-6 ml-3">
+                    <div class="absolute -left-[17px] top-0 w-8 h-8 rounded-full bg-indigo-600 text-white flex items-center justify-center text-xs shadow">
+                        <i class="fa-solid fa-torii-gate"></i>
+                    </div>
+                    <div class="flex-1">
+                        <span class="text-sm font-bold text-indigo-600">08:00 - 08:45</span>
+                        <h4 class="text-base font-bold text-slate-900 mt-1">玉里神社遺址 散步</h4>
+                        <p class="text-sm text-slate-600 mt-1">辦理退房後順訪玉里神社遺址，鳥居參道拍照、漫步吸清新空氣。</p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item -->
+                <div class="flex gap-4 relative pb-6 border-l-2 border-amber-200 pl-6 ml-3">
+                    <div class="absolute -left-[17px] top-0 w-8 h-8 rounded-full bg-amber-500 text-white flex items-center justify-center text-xs shadow">
+                        <i class="fa-solid fa-drumstick-bite"></i>
+                    </div>
+                    <div class="flex-1">
+                        <span class="text-sm font-bold text-amber-600">11:00 - 12:30</span>
+                        <h4 class="text-base font-bold text-slate-900 mt-1">都蘭桶子雞【午餐】</h4>
+                        <p class="text-sm text-slate-600 mt-1">經玉長公路切至台 11 線東海岸，享用在地招牌柴燒桶子雞與野味合菜。</p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item -->
+                <div class="flex gap-4 relative pb-6 border-l-2 border-slate-200 pl-6 ml-3">
+                    <div class="absolute -left-[17px] top-0 w-8 h-8 rounded-full bg-slate-200 text-slate-600 flex items-center justify-center text-xs">
+                        <i class="fa-solid fa-cat"></i>
+                    </div>
+                    <div class="flex-1">
+                        <span class="text-sm font-bold text-slate-500">13:30 - 14:10</span>
+                        <h4 class="text-base font-bold text-slate-900 mt-1">太麻里福興宮（招財貓土地公廟）</h4>
+                        <p class="text-sm text-slate-600 mt-1">參拜祈福、特色招財貓公仔打卡拍照、團員下車舒展筋骨。</p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item -->
+                <div class="flex gap-4 relative pb-6 border-l-2 border-indigo-200 pl-6 ml-3">
+                    <div class="absolute -left-[17px] top-0 w-8 h-8 rounded-full bg-indigo-500 text-white flex items-center justify-center text-xs shadow">
+                        <i class="fa-solid fa-store"></i>
+                    </div>
+                    <div class="flex-1">
+                        <span class="text-sm font-bold text-indigo-600">15:00 - 15:45</span>
+                        <h4 class="text-base font-bold text-slate-900 mt-1">大武之心南迴驛站</h4>
+                        <p class="text-sm text-slate-600 mt-1">南迴公路前最佳大型中繼休息站，採買台東伴手禮、喝咖啡、使用大型洗手室。</p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item -->
+                <div class="flex gap-4 relative pb-6 border-l-2 border-amber-200 pl-6 ml-3">
+                    <div class="absolute -left-[17px] top-0 w-8 h-8 rounded-full bg-amber-500 text-white flex items-center justify-center text-xs shadow">
+                        <i class="fa-solid fa-sun"></i>
+                    </div>
+                    <div class="flex-1">
+                        <span class="text-sm font-bold text-amber-600">17:00 - 18:00</span>
+                        <h4 class="text-base font-bold text-slate-900 mt-1">枋寮海景晚餐【晚餐二選一】</h4>
+                        <p class="text-sm text-slate-600 mt-1">1. <strong>椰們海景餐廳</strong>：質感海景餐酒館看夕陽 ｜ 2. <strong>枋新‧饗樂</strong>：新龍社區在地石斑魚風味餐。</p>
+                    </div>
+                </div>
+
+                <!-- Timeline Item -->
+                <div class="flex gap-4 relative border-l-2 border-emerald-200 pl-6 ml-3">
+                    <div class="absolute -left-[17px] top-0 w-8 h-8 rounded-full bg-emerald-600 text-white flex items-center justify-center text-xs shadow">
+                        <i class="fa-solid fa-flag-checkered"></i>
+                    </div>
+                    <div class="flex-1">
+                        <span class="text-sm font-bold text-emerald-600">18:45 - 19:00</span>
+                        <h4 class="text-base font-bold text-slate-900 mt-1">返抵屏東長耘花園（圓滿賦歸）</h4>
+                        <p class="text-sm text-slate-600 mt-1">平安返抵屏東長耘花園，領取行李，結束充實快樂的四天三夜員工旅遊！</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- NOTICE & CHECKLIST SECTION -->
+        <section id="content-notice" class="tab-content hidden space-y-6">
+            <!-- Notice Header -->
+            <div class="bg-gradient-to-r from-emerald-600 to-teal-700 text-white p-6 rounded-2xl shadow-md">
+                <h3 class="text-xl font-bold flex items-center gap-2">
+                    <i class="fa-solid fa-bell"></i>
+                    <span>12月中旬出發・行前通知與注意事項</span>
+                </h3>
+                <p class="text-emerald-100 text-sm mt-1">請參團同仁於出發前詳閱以下事項，並可勾選下方清單檢查行李準備進度！</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Weather & Important Notes -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm space-y-4">
+                    <h4 class="font-bold text-slate-900 text-base flex items-center gap-2 border-b border-slate-100 pb-3">
+                        <i class="fa-solid fa-triangle-exclamation text-amber-500"></i>
+                        <span>重要旅遊須知</span>
+                    </h4>
+
+                    <div class="space-y-3 text-sm text-slate-600">
+                        <div class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-[#0284c7] fa-shirt text-brand-600 mt-1"></i>
+                            <div>
+                                <strong class="text-slate-800">洋蔥式多層次穿法：</strong>
+                                12月中平原與太平山高山溫差大（山頂常低於10°C），請備保暖外套、毛帽、圍巾。
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-shoe-prints text-amber-600 mt-1"></i>
+                            <div>
+                                <strong class="text-slate-800">舒適防滑鞋履：</strong>
+                                見晴步道與羅東林場需步行，請穿著好走、防滑之運動健走鞋。
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-umbrella text-blue-500 mt-1"></i>
+                            <div>
+                                <strong class="text-slate-800">隨身攜帶雨具：</strong>
+                                宜蘭及花蓮山區受東北季風影響易有局部陣雨，請隨身備折疊傘。
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-pills text-rose-500 mt-1"></i>
+                            <div>
+                                <strong class="text-slate-800">常備藥品與暈車藥：</strong>
+                                太平山山路與南迴公路蜿蜒，易暈車者請自備暈車藥並於上車前30分鐘服用。
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interactive Packing Checklist -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm space-y-4" id="checklist">
+                    <h4 class="font-bold text-slate-900 text-base flex items-center justify-between border-b border-slate-100 pb-3">
+                        <span class="flex items-center gap-2">
+                            <i class="fa-solid fa-square-check text-emerald-600"></i>
+                            <span>互動打包檢查清單</span>
+                        </span>
+                        <span class="text-xs font-normal text-slate-500" id="check-progress">0/10 完成</span>
+                    </h4>
+
+                    <div class="space-y-2.5" id="checklist-items">
+                        <!-- Checkbox Item -->
+                        <label class="flex items-center gap-3 p-2.5 rounded-xl hover:bg-slate-50 cursor-pointer border border-transparent hover:border-slate-200 transition">
+                            <input type="checkbox" onchange="updateProgress()" class="w-4 h-4 text-emerald-600 rounded border-slate-300 focus:ring-emerald-500">
+                            <span class="text-sm text-slate-700">身分證件 / 健保卡（入園與備用）</span>
+                        </label>
+                        <label class="flex items-center gap-3 p-2.5 rounded-xl hover:bg-slate-50 cursor-pointer border border-transparent hover:border-slate-200 transition">
+                            <input type="checkbox" onchange="updateProgress()" class="w-4 h-4 text-emerald-600 rounded border-slate-300 focus:ring-emerald-500">
+                            <span class="text-sm text-slate-700">高山保暖厚外套 / 防風外套</span>
+                        </label>
+                        <label class="flex items-center gap-3 p-2.5 rounded-xl hover:bg-slate-50 cursor-pointer border border-transparent hover:border-slate-200 transition">
+                            <input type="checkbox" onchange="updateProgress()" class="w-4 h-4 text-emerald-600 rounded border-slate-300 focus:ring-emerald-500">
+                            <span class="text-sm text-slate-700">毛帽 / 圍巾 / 保暖手套（太平山用）</span>
+                        </label>
+                        <label class="flex items-center gap-3 p-2.5 rounded-xl hover:bg-slate-50 cursor-pointer border border-transparent hover:border-slate-200 transition">
+                            <input type="checkbox" onchange="updateProgress()" class="w-4 h-4 text-emerald-600 rounded border-slate-300 focus:ring-emerald-500">
+                            <span class="text-sm text-slate-700">個人常備藥品 / 暈車藥</span>
+                        </label>
+                        <label class="flex items-center gap-3 p-2.5 rounded-xl hover:bg-slate-50 cursor-pointer border border-transparent hover:border-slate-200 transition">
+                            <input type="checkbox" onchange="updateProgress()" class="w-4 h-4 text-emerald-600 rounded border-slate-300 focus:ring-emerald-500">
+                            <span class="text-sm text-slate-700">泳衣 / 泳褲 / 泳帽（礁溪溫泉）</span>
+                        </label>
+                        <label class="flex items-center gap-3 p-2.5 rounded-xl hover:bg-slate-50 cursor-pointer border border-transparent hover:border-slate-200 transition">
+                            <input type="checkbox" onchange="updateProgress()" class="w-4 h-4 text-emerald-600 rounded border-slate-300 focus:ring-emerald-500">
+                            <span class="text-sm text-slate-700">保溫水瓶 / 隨身小折疊傘</span>
+                        </label>
+                        <label class="flex items-center gap-3 p-2.5 rounded-xl hover:bg-slate-50 cursor-pointer border border-transparent hover:border-slate-200 transition">
+                            <input type="checkbox" onchange="updateProgress()" class="w-4 h-4 text-emerald-600 rounded border-slate-300 focus:ring-emerald-500">
+                            <span class="text-sm text-slate-700">行動電源 / 充電線材</span>
+                        </label>
+                        <label class="flex items-center gap-3 p-2.5 rounded-xl hover:bg-slate-50 cursor-pointer border border-transparent hover:border-slate-200 transition">
+                            <input type="checkbox" onchange="updateProgress()" class="w-4 h-4 text-emerald-600 rounded border-slate-300 focus:ring-emerald-500">
+                            <span class="text-sm text-slate-700">個人盥洗用品（響應環保減塑）</span>
+                        </label>
+                        <label class="flex items-center gap-3 p-2.5 rounded-xl hover:bg-slate-50 cursor-pointer border border-transparent hover:border-slate-200 transition">
+                            <input type="checkbox" onchange="updateProgress()" class="w-4 h-4 text-emerald-600 rounded border-slate-300 focus:ring-emerald-500">
+                            <span class="text-sm text-slate-700">防滑舒適運動鞋</span>
+                        </label>
+                        <label class="flex items-center gap-3 p-2.5 rounded-xl hover:bg-slate-50 cursor-pointer border border-transparent hover:border-slate-200 transition">
+                            <input type="checkbox" onchange="updateProgress()" class="w-4 h-4 text-emerald-600 rounded border-slate-300 focus:ring-emerald-500">
+                            <span class="text-sm text-slate-700">好心情與愉快放鬆的心</span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-slate-200 py-6 text-center text-xs text-slate-500 mt-auto">
+        <div class="max-w-6xl mx-auto px-4">
+            <p>屏東出發 宜蘭・花東四天三夜員工旅遊行程表 ｜ 祝全體同仁旅途愉快！</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Tab switching and Checklist calculation -->
+    <script>
+        function switchTab(tabName) {
+            // Hide all tab contents
+            const contents = document.querySelectorAll('.tab-content');
+            contents.forEach(el => el.classList.add('hidden'));
+
+            // Reset tab styles
+            const tabs = document.querySelectorAll('.nav-tab');
+            tabs.forEach(tab => {
+                tab.className = 'nav-tab px-4 py-2 rounded-xl text-sm font-bold whitespace-nowrap transition-all duration-200 flex items-center space-x-2 text-slate-600 hover:bg-slate-100';
+                const badge = tab.querySelector('span:first-child');
+                if (badge && !badge.classList.contains('fa-circle-info')) {
+                    badge.className = 'bg-slate-200 px-2 py-0.5 rounded-md text-xs text-slate-700';
+                }
+            });
+
+            // Show selected tab content
+            const activeContent = document.getElementById('content-' + tabName);
+            if (activeContent) {
+                activeContent.classList.remove('hidden');
+            }
+
+            // Highlight selected tab button
+            const activeTab = document.getElementById('tab-' + tabName);
+            if (activeTab) {
+                if (tabName === 'notice') {
+                    activeTab.className = 'nav-tab px-4 py-2 rounded-xl text-sm font-bold whitespace-nowrap transition-all duration-200 flex items-center space-x-2 text-white bg-emerald-600 shadow-md shadow-emerald-600/20 ml-auto';
+                } else {
+                    activeTab.className = 'nav-tab px-4 py-2 rounded-xl text-sm font-bold whitespace-nowrap transition-all duration-200 flex items-center space-x-2 bg-brand-600 text-white shadow-md shadow-brand-500/20';
+                    const badge = activeTab.querySelector('span:first-child');
+                    if (badge) {
+                        badge.className = 'bg-white/20 px-2 py-0.5 rounded-md text-xs text-white';
+                    }
+                }
+            }
+
+            // Smooth scroll up to tab bar
+            window.scrollTo({ top: 180, behavior: 'smooth' });
+        }
+
+        function updateProgress() {
+            const checkboxes = document.querySelectorAll('#checklist-items input[type="checkbox"]');
+            const total = checkboxes.length;
+            let checkedCount = 0;
+            checkboxes.forEach(cb => {
+                if (cb.checked) checkedCount++;
+            });
+            const progressEl = document.getElementById('check-progress');
+            if (progressEl) {
+                progressEl.innerText = `${checkedCount}/${total} 完成`;
+            }
+        }
+    </script>
+</body>
+</html>
